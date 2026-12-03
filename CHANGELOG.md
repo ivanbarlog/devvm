@@ -241,6 +241,11 @@ These changes are on `main` and go out in the next release.
 - base keeps jq again, which bases built since Ubuntu's latest jq update lacked, and `devvm update` in a VM's folder gives the VM a base with jq ([details](https://next.devvm.dev/docs/releases/0.2.0/#jq-in-base)).
 - A first run no longer fails while a shared tool's newest release lacks a platform's download, such as Node 24.23.0's musl builds, because devvm uses that tool's newest older version with every download again ([details](https://next.devvm.dev/docs/releases/0.2.0/#a-tool-release-without-every-download)).
 
+<details><summary>If you use Kiro CLI</summary>
+
+- `--agents kiro` gives a VM Kiro CLI as `kiro-cli`, with your Kiro settings from `devvm agent import`, and you log in once in each VM, because devvm keeps no Kiro login ([Kiro CLI login](https://next.devvm.dev/docs/using/coding-agents/#kiro-cli-login), [details](https://next.devvm.dev/docs/releases/0.2.0/#kiro-cli)).
+
+</details>
 <details><summary>If you use opencode</summary>
 
 - `devvm history export` and `devvm history import` now leave out opencode 2.4's machine key and paired machines, its service's password and its terminals' access tokens, which a VM made again still keeps ([details](https://next.devvm.dev/docs/releases/0.2.0/#opencodes-machine-key-in-history-exports)).
